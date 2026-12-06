@@ -39,3 +39,8 @@
 !/.zprofile
 !/README.md
 !/.github
+!/AGENTS.md
+!/LICENSE
+!/SECURITY.md
+!/.markdownlint.yaml
+!/.vscode/extensions.json
