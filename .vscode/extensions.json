@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "github.copilot",
+    "github.copilot-chat",
+    "editorconfig.editorconfig",
+    "oderwat.indent-rainbow",
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+    "eamodio.gitlens",
+    "davidanson.vscode-markdownlint",
+    "ms-vscode.powershell"
+  ]
+}
