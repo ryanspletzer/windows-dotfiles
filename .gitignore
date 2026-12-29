@@ -13,10 +13,10 @@
 /OneDrive/Documents/*
 !/OneDrive/Documents/PowerShell
 /OneDrive/Documents/PowerShell/*
-!/OneDrive/Documents/PowerShell/*_profile.ps1
+!/OneDrive/Documents/PowerShell/*_[Pp]rofile.ps1
 !/OneDrive/Documents/WindowsPowerShell
 /OneDrive/Documents/WindowsPowerShell/*
-!/OneDrive/Documents/WindowsPowerShell/*_profile.ps1
+!/OneDrive/Documents/WindowsPowerShell/*_[Pp]rofile.ps1
 !/OneDrive - Autodesk
 /OneDrive - Autodesk/*
 !/OneDrive - Autodesk/Documents
@@ -29,12 +29,12 @@
 !/OneDrive - Autodesk/Documents/WindowsPowerShell/*_profile.ps1
 !/Documents
 /Documents/*
-!/Documents/Powershell
-/Documents/Powershell/*
-!/Documents/Powershell/*_profile.ps1
-!/Documents/WindowsPowershell
-/Documents/WindowsPowershell/*
-!/Documents/WindowsPowershell/*_profile.ps1
+!/Documents/PowerShell
+/Documents/PowerShell/*
+!/Documents/PowerShell/*_profile.ps1
+!/Documents/WindowsPowerShell
+/Documents/WindowsPowerShell/*
+!/Documents/WindowsPowerShell/*_profile.ps1
 !/.oh-my-posh
 !/.zshrc
 !/.zprofile
@@ -44,4 +44,5 @@
 !/LICENSE
 !/SECURITY.md
 !/.markdownlint.yaml
+!/.typos.toml
 !/.vscode/extensions.json
