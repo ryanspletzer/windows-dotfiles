@@ -1,5 +1,7 @@
 # windows-dotfiles
 
+[![CI](https://github.com/ryanspletzer/windows-dotfiles/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanspletzer/windows-dotfiles/actions/workflows/ci.yml)
+
 Windows dotfiles.
 
 ## Contributing
