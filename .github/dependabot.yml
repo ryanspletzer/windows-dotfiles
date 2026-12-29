@@ -5,6 +5,8 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 3
     commit-message:
       prefix: ci
       include: scope
@@ -12,3 +14,13 @@ updates:
       actions:
         patterns:
           - "*"
+  # Add one entry per language ecosystem the repo uses (uv, npm, bundler, ...).
+  # - package-ecosystem: uv
+  #   directory: "/"
+  #   schedule:
+  #     interval: weekly
+  #   cooldown:
+  #     default-days: 3
+  #   commit-message:
+  #     prefix: chore
+  #     include: scope
