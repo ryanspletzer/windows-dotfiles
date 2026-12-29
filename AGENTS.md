@@ -18,11 +18,15 @@ and re-ignore the contents of any folder you open up.
 
 ## Checks
 
-CI runs two linters; run them locally before pushing.
+CI runs these checks; run them locally before pushing.
+zizmor audits the workflows, typos checks spelling, and betterleaks scans the whole git history for secrets.
 
 ```bash
 npx --yes markdownlint-cli2 "**/*.md"
 actionlint
+uvx --exclude-newer "3 days" zizmor@1.33.1 .github/
+uvx --exclude-newer "3 days" typos@1.53.0
+uvx --exclude-newer "3 days" --from betterleaks-cli@2.0.3 betterleaks git . --redact --no-banner
 ```
 
 ## Contribution policy
@@ -37,4 +41,4 @@ do not edit it here.
   the root is the user profile folder, so it would apply to every project under it
   that lacks its own `root = true` file.
 - No `PSScriptAnalyzer` job in CI (2026-12-06):
-  the profiles are personal configuration, and CI covers Markdown and workflows only.
+  the profiles are personal configuration, and CI covers Markdown, workflows, spelling, and secrets only.
