@@ -45,4 +45,5 @@
 !/SECURITY.md
 !/.markdownlint.yaml
 !/.typos.toml
+!/.npmrc
 !/.vscode/extensions.json
