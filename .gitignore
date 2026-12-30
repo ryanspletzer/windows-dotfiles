@@ -44,6 +44,7 @@
 !/LICENSE
 !/SECURITY.md
 !/.markdownlint.yaml
+!/.pre-commit-config.yaml
 !/.typos.toml
 !/.npmrc
 !/.vscode/extensions.json
